@@ -1,0 +1,8 @@
+{
+  "name": "roblox-stats-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js" },
+  "engines": { "node": ">=20.12" },
+  "dependencies": { "discord.js": "^14" }
+}
